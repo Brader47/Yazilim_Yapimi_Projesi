@@ -1,0 +1,20 @@
+
+==================================================
+        KELİME EZBERLEME SİSTEMİ ANALİZ RAPORU        
+==================================================
+Tarih: 2026-05-28 20:59:11
+Öğrenci Durum Raporu
+--------------------------------------------------
+* Havuzdaki Toplam Kelime           : 5
+* Süreçteki Aşamalarda Olan Kelime   : 5
+* Tamamen Ezberlenen Kelime Sayısı   : 0
+
+Sınav Performans Analizi
+--------------------------------------------------
+* Toplam Doğru Cevap Sayısı        : 5
+* Toplam Yanlış Cevap Sayısı       : 0
+
+==================================================
+YÜZDESEL GENEL BAŞARI ORANI: %100.0
+==================================================
+Not: Bu döküman yazıcıdan kağıt üzerine çıktı alınmaya uygundur.
